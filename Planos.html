@@ -22,8 +22,13 @@
     <a-plane position="0 0.01 -4.4" rotation="-90 0 0" width="8.3" height="1.5" color="#a89f91"></a-plane>
 
     <!-- MUROS PERIMETRALES (Altura: 2.6m) -->
-    <a-box position="-4.25 1.3 0" width="0.18" height="2.6" depth="10.5" color="#f2efe9"></a-box>
-    <a-box position="4.25 1.3 0" width="0.18" height="2.6" depth="10.5" color="#f2efe9"></a-box>
+     <!-- Pared Izquierda dividida: Interior alto (Z de -3.6 a 5.25) + Barandilla terraza baja (Z de -5.25 a -3.6) -->
+    <a-box position="-4.25 1.3 0.825" width="0.18" height="2.6" depth="8.85" color="#f2efe9"></a-box>
+    <a-box position="-4.25 0.6 -4.425" width="0.18" height="1.2" depth="1.65" color="#e0dcd3"></a-box>
+
+    <!-- Pared Derecha dividida: Interior alto (Z de -3.6 a 5.25) + Barandilla terraza baja (Z de -5.25 a -3.6) -->
+    <a-box position="4.25 1.3 0.825" width="0.18" height="2.6" depth="8.85" color="#f2efe9"></a-box>
+    <a-box position="4.25 0.6 -4.425" width="0.18" height="1.2" depth="1.65" color="#e0dcd3"></a-box>
     <a-box position="0 0.6 -5.25" width="8.68" height="1.2" depth="0.18" color="#e0dcd3"></a-box>
 
     <!-- Pared Inferior con hueco de Puerta de Entrada -->
