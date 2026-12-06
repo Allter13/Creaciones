@@ -331,7 +331,11 @@
     <a-cylinder position="2.1 2.58 -1.2" radius="0.22" height="0.04" color="#ffffff" emissive="#fffbe6" emissive-intensity="0.9"></a-cylinder>
     <a-light type="point" color="#fff4db" intensity="0.7" distance="7" position="2.1 2.40 -1.2"></a-light>
 
-    
+    <a-entity movement-controls="fly:true" position="0 1.6 0" rotation="0 0 0"> 
+      <a-camera wasd-controls="acceleration:100; fly:true" look-controls position="0 1.6 0"></a-camera> <!-- Esta es por defecto a la altura de los ojos -->
+      <a-entity oculus-touch-controls="hand: right"></a-entity>
+      <a-entity oculus-touch-controls="hand: left"></a-entity>
+    </a-entity>
 
 
     </a-scene>
