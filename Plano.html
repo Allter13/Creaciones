@@ -71,46 +71,49 @@
     <a-box position="-1.62 0.92 4.75" width="0.03" height="0.45" depth="0.35" color="#4a90e2"></a-box>
     <a-box position="-3.1 0.015 3.85" width="0.75" height="0.02" depth="0.45" color="#5c768d"></a-box>
 
-    <!-- ========================================== -->
+       <!-- ========================================== -->
     <!-- ZONA INFERIOR DERECHA: COCINA              -->
     <!-- ========================================== -->
+    <!-- Tabiques de la cocina -->
     <a-box position="-0.15 1.3 4.85" width="0.14" height="2.6" depth="0.8" color="#ffffff"></a-box>
     <a-box position="-0.15 1.3 3.1" width="0.14" height="2.6" depth="0.7" color="#ffffff"></a-box>
     <a-box position="-0.15 2.35 3.95" width="0.14" height="0.5" depth="1.0" color="#ffffff"></a-box>
     <a-box position="2.05 1.3 2.75" width="4.4" height="2.6" depth="0.14" color="#ffffff"></a-box>
 
-    <!-- Encimera y muebles de cocina -->
-    <a-box position="1.6 0.45 4.85" width="3.3" height="0.9" depth="0.65" color="#e6e6e6"></a-box>
-    <a-box position="3.85 0.45 3.95" width="0.65" height="0.9" depth="2.2" color="#e6e6e6"></a-box>
-    <a-cylinder position="2.0 0.91 4.85" radius="0.22" height="0.05" color="#999999"></a-cylinder>
+    <!-- FRIGORÍFICO (a la derecha nada más entrar por la puerta) -->
+    <!-- Cuerpo principal -->
+    <a-box position="0.28 0.95 4.82" width="0.65" height="1.90" depth="0.65" color="#d8dee3" metalness="0.4" roughness="0.3"></a-box>
+    <!-- Línea divisoria puerta nevera / congelador -->
+    <a-box position="0.28 0.65 4.49" width="0.65" height="0.015" depth="0.01" color="#666666"></a-box>
+    <!-- Tiradores metálicos -->
+    <a-box position="0.52 1.15 4.48" width="0.02" height="0.45" depth="0.03" color="#888888"></a-box>
+    <a-box position="0.52 0.45 4.48" width="0.02" height="0.25" depth="0.03" color="#888888"></a-box>
 
-     <!-- ========================================== -->
-    <!-- ZONA INFERIOR DERECHA: COCINA              -->
-    <!-- ========================================== -->
-    <a-box position="-0.15 1.3 4.85" width="0.14" height="2.6" depth="0.8" color="#ffffff"></a-box>
-    <a-box position="-0.15 1.3 3.1" width="0.14" height="2.6" depth="0.7" color="#ffffff"></a-box>
-    <a-box position="-0.15 2.35 3.95" width="0.14" height="0.5" depth="1.0" color="#ffffff"></a-box>
-    <a-box position="2.05 1.3 2.75" width="4.4" height="2.6" depth="0.14" color="#ffffff"></a-box>
-
-    <!-- Encimeras de cocina -->
-    <a-box position="1.6 0.45 4.85" width="3.3" height="0.9" depth="0.65" color="#e6e6e6"></a-box>
+    <!-- Encimeras de cocina (ajustadas para dejar hueco al frigorífico) -->
+    <a-box position="1.95 0.45 4.85" width="2.65" height="0.9" depth="0.65" color="#e6e6e6"></a-box>
     <a-box position="3.85 0.45 3.95" width="0.65" height="0.9" depth="2.2" color="#e6e6e6"></a-box>
 
-    <!-- Fregadero movido a la encimera inferior -->
-    <a-cylinder position="1.6 0.91 4.85" radius="0.22" height="0.05" color="#999999"></a-cylinder>
+    <!-- FREGADERO CON GRIFO (en la encimera inferior) -->
+    <!-- Pila del fregadero -->
+    <a-cylinder position="1.85 0.905 4.85" radius="0.22" height="0.02" color="#999999" metalness="0.6"></a-cylinder>
+    <a-cylinder position="1.85 0.91 4.85" radius="0.18" height="0.022" color="#555555"></a-cylinder>
+    <!-- Caño vertical del grifo -->
+    <a-cylinder position="1.85 1.04 5.05" radius="0.015" height="0.26" color="#cccccc" metalness="0.8"></a-cylinder>
+    <!-- Caño horizontal hacia la pila -->
+    <a-cylinder position="1.85 1.16 4.97" rotation="90 0 0" radius="0.015" height="0.18" color="#cccccc" metalness="0.8"></a-cylinder>
+    <!-- Boca del grifo -->
+    <a-cylinder position="1.85 1.14 4.89" radius="0.015" height="0.04" color="#cccccc" metalness="0.8"></a-cylinder>
 
-    <!-- HORNO EMPOTRADO (de frente a la puerta en Z = 3.95) -->
+    <!-- HORNO EMPOTRADO (de frente al entrar en Z = 3.95) -->
     <a-box position="3.52 0.45 3.95" width="0.03" height="0.65" depth="0.62" color="#222222"></a-box>
     <a-box position="3.50 0.43 3.95" width="0.01" height="0.45" depth="0.50" color="#111111"></a-box>
     <a-box position="3.48 0.62 3.95" width="0.02" height="0.02" depth="0.46" color="#cccccc"></a-box>
 
-    <!-- PLACA VITROCERÁMICA (encima del horno) -->
+    <!-- PLACA VITROCERÁMICA -->
     <a-box position="3.85 0.91 3.95" width="0.52" height="0.02" depth="0.62" color="#1a1a1a"></a-box>
 
-    <!-- CAMPANA EXTRACTORA (en la pared derecha a la misma altura) -->
-    <!-- Visera inferior -->
+    <!-- CAMPANA EXTRACTORA -->
     <a-box position="3.86 1.65 3.95" width="0.58" height="0.08" depth="0.75" color="#b0b5ba" metalness="0.6" roughness="0.3"></a-box>
-    <!-- Conducto vertical hasta el techo -->
     <a-box position="4.02 2.12 3.95" width="0.26" height="0.90" depth="0.28" color="#b0b5ba" metalness="0.6" roughness="0.3"></a-box>
 
     <!-- ========================================== -->
