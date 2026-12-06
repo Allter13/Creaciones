@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Plano 3D Interactivo - A-Frame</title>
+  <script src="https://aframe.io"></script>
+</head>
+<body>
+  <a-scene background="color: #87CEEB">
+    <!-- Iluminación -->
+    <a-light type="ambient" color="#ffffff" intensity="0.65"></a-light>
+    <a-light type="directional" color="#fff5e6" intensity="0.75" position="5 12 8"></a-light>
+
+    <!-- Cámara / Jugador -->
+    <a-camera position="-0.8 1.65 3.8" wasd-controls="acceleration: 18" look-controls>
+      <a-cursor color="#333333" scale="0.6 0.6 0.6"></a-cursor>
+    </a-camera>
+
+    <!-- SUELO GENERAL (8.5m x 10.5m) -->
+    <a-plane position="0 0 0" rotation="-90 0 0" width="8.5" height="10.5" color="#d9cbb8"></a-plane>
+    <!-- Suelo exterior terraza superior -->
+    <a-plane position="0 0.01 -4.4" rotation="-90 0 0" width="8.3" height="1.5" color="#a89f91"></a-plane>
+
+    <!-- MUROS PERIMETRALES (Altura: 2.6m) -->
+    <a-box position="-4.25 1.3 0" width="0.18" height="2.6" depth="10.5" color="#f2efe9"></a-box>
+    <a-box position="4.25 1.3 0" width="0.18" height="2.6" depth="10.5" color="#f2efe9"></a-box>
+    <a-box position="0 0.6 -5.25" width="8.68" height="1.2" depth="0.18" color="#e0dcd3"></a-box>
+
+    <!-- Pared Inferior con hueco de Puerta de Entrada -->
+    <a-box position="-2.875 1.3 5.25" width="2.75" height="2.6" depth="0.18" color="#f2efe9"></a-box>
+    <a-box position="1.875 1.3 5.25" width="4.75" height="2.6" depth="0.18" color="#f2efe9"></a-box>
+    <a-box position="-1.0 2.35 5.25" width="1.0" height="0.5" depth="0.18" color="#f2efe9"></a-box>
+
+    <!-- ========================================== -->
+    <!-- ZONA INFERIOR IZQUIERDA: BAÑO Y ARMARIO    -->
+    <!-- ========================================== -->
+    <a-box position="-1.5 1.3 4.85" width="0.14" height="2.6" depth="0.8" color="#ffffff"></a-box>
+    <a-box position="-1.5 1.3 2.45" width="0.14" height="2.6" depth="2.0" color="#ffffff"></a-box>
+    <a-box position="-1.5 2.35 3.95" width="0.14" height="0.5" depth="1.0" color="#ffffff"></a-box>
+    <a-box position="-2.875 1.3 2.75" width="2.75" height="2.6" depth="0.14" color="#ffffff"></a-box>
+    <a-box position="-2.875 1.3 1.5" width="2.75" height="2.6" depth="0.14" color="#ffffff"></a-box>
+
+    <!-- Suelo azulejo claro baño -->
+    <a-plane position="-2.85 0.005 3.95" rotation="-90 0 0" width="2.6" height="2.3" color="#eef4f7"></a-plane>
+
+    <!-- Bañera con interior azulado y grifo -->
+    <a-box position="-3.25 0.28 3.2" width="1.75" height="0.56" depth="0.72" color="#ffffff"></a-box>
+    <a-box position="-3.25 0.565 3.2" width="1.55" height="0.01" depth="0.54" color="#cce6ff"></a-box>
+    <a-cylinder position="-4.05 0.65 3.2" radius="0.025" height="0.18" color="#b0b0b0"></a-cylinder>
+
+    <!-- Mueble Lavabo + Lavabo + Grifo + Espejo -->
+    <a-box position="-3.88 0.42 4.05" width="0.5" height="0.84" depth="0.65" color="#d2b48c"></a-box>
+    <a-box position="-3.88 0.86 4.05" width="0.52" height="0.06" depth="0.67" color="#ffffff"></a-box>
+    <a-cylinder position="-3.88 0.90 4.05" radius="0.18" height="0.04" color="#e0e0e0"></a-cylinder>
+    <a-cylinder position="-4.05 0.96 4.05" radius="0.018" height="0.14" color="#b0b0b0"></a-cylinder>
+    <a-box position="-4.14 1.45 4.05" width="0.03" height="0.85" depth="0.65" color="#4a4a4a"></a-box>
+    <a-box position="-4.13 1.45 4.05" width="0.035" height="0.78" depth="0.58" color="#b8e2f8" metalness="0.6" roughness="0.1"></a-box>
+
+    <!-- Inodoro -->
+    <a-cylinder position="-3.6 0.20 4.82" radius="0.16" height="0.40" color="#ffffff"></a-cylinder>
+    <a-cylinder position="-3.6 0.41 4.82" radius="0.19" height="0.04" color="#f5f5f5"></a-cylinder>
+    <a-box position="-3.6 0.58 5.05" width="0.42" height="0.38" depth="0.18" color="#ffffff"></a-box>
+
+    <!-- Bidé -->
+    <a-cylinder position="-2.65 0.20 4.88" radius="0.17" height="0.40" color="#ffffff"></a-cylinder>
+    <a-cylinder position="-2.65 0.41 4.88" radius="0.19" height="0.03" color="#e6e6e6"></a-cylinder>
+    <a-cylinder position="-2.65 0.47 5.04" radius="0.015" height="0.12" color="#b0b0b0"></a-cylinder>
+
+    <!-- Toallero y Alfombrilla -->
+    <a-cylinder position="-1.60 1.15 4.75" rotation="90 0 0" radius="0.015" height="0.45" color="#b0b0b0"></a-cylinder>
+    <a-box position="-1.62 0.92 4.75" width="0.03" height="0.45" depth="0.35" color="#4a90e2"></a-box>
+    <a-box position="-3.1 0.015 3.85" width="0.75" height="0.02" depth="0.45" color="#5c768d"></a-box>
+
+    <!-- ========================================== -->
+    <!-- ZONA INFERIOR DERECHA: COCINA              -->
+    <!-- ========================================== -->
+    <a-box position="-0.15 1.3 4.85" width="0.14" height="2.6" depth="0.8" color="#ffffff"></a-box>
+    <a-box position="-0.15 1.3 3.1" width="0.14" height="2.6" depth="0.7" color="#ffffff"></a-box>
+    <a-box position="-0.15 2.35 3.95" width="0.14" height="0.5" depth="1.0" color="#ffffff"></a-box>
+    <a-box position="2.05 1.3 2.75" width="4.4" height="2.6" depth="0.14" color="#ffffff"></a-box>
+
+    <!-- Encimera y muebles de cocina -->
+    <a-box position="1.6 0.45 4.85" width="3.3" height="0.9" depth="0.65" color="#e6e6e6"></a-box>
+    <a-box position="3.85 0.45 3.95" width="0.65" height="0.9" depth="2.2" color="#e6e6e6"></a-box>
+    <a-cylinder position="2.0 0.91 4.85" radius="0.22" height="0.05" color="#999999"></a-cylinder>
+
+    <!-- ========================================== -->
+    <!-- ZONA CENTRAL-SUPERIOR: DORMITORIO Y SALÓN  -->
+    <!-- ========================================== -->
+    <!-- Tabique divisorio entre Dormitorio (izq) y Salón (der) -->
+    <a-box position="0.0 1.3 -1.05" width="0.14" height="2.6" depth="5.1" color="#ffffff"></a-box>
+    <!-- Tabique inferior dormitorio con puerta de acceso -->
+    <a-box position="-1.3 1.3 1.5" width="0.4" height="2.6" depth="0.14" color="#ffffff"></a-box>
+    <a-box position="-0.3 1.3 1.5" width="0.6" height="2.6" depth="0.14" color="#ffffff"></a-box>
+    <a-box position="-0.85 2.35 1.5" width="0.7" height="0.5" depth="0.14" color="#ffffff"></a-box>
+
+    <!-- ========================================== -->
+    <!-- MOBILIARIO DORMITORIO (IZQUIERDA)          -->
+    <!-- ========================================== -->
+    <a-box position="-2.8 0.01 -1.0" width="2.4" height="0.015" depth="2.6" color="#b8a99a"></a-box>
+    <a-box position="-4.11 0.55 -1.0" width="0.10" height="1.10" depth="1.75" color="#6e4f3a"></a-box>
+    <a-box position="-3.10 0.18 -1.0" width="1.95" height="0.28" depth="1.60" color="#8c664c"></a-box>
+    <a-box position="-3.10 0.40 -1.0" width="1.90" height="0.20" depth="1.54" color="#f7f7f7"></a-box>
+    <a-box position="-2.80 0.41 -1.0" width="1.32" height="0.21" depth="1.58" color="#4b6b88"></a-box>
+    <a-box position="-3.82 0.54 -1.38" width="0.38" height="0.12" depth="0.62" color="#ffffff"></a-box>
+    <a-box position="-3.82 0.54 -0.62" width="0.38" height="0.12" depth="0.62" color="#ffffff"></a-box>
+
+    <a-box position="-3.92 0.25 -2.18" width="0.42" height="0.50" depth="0.45" color="#6e4f3a"></a-box>
+    <a-cylinder position="-3.92 0.55 -2.18" radius="0.04" height="0.10" color="#333333"></a-cylinder>
+    <a-cylinder position="-3.92 0.68 -2.18" radius="0.11" height="0.16" color="#fff3d1"></a-cylinder>
+
+    <a-box position="-3.92 0.25 0.18" width="0.42" height="0.50" depth="0.45" color="#6e4f3a"></a-box>
+    <a-cylinder position="-3.92 0.55 0.18" radius="0.04" height="0.10" color="#333333"></a-cylinder>
+    <a-cylinder position="-3.92 0.68 0.18" radius="0.11" height="0.16" color="#fff3d1"></a-cylinder>
+
+    <a-box position="-0.38 1.05 -0.8" width="0.60" height="2.10" depth="1.60" color="#d9c3a9"></a-box>
+    <a-box position="-0.685 1.05 -0.8" width="0.01" height="2.05" depth="0.02" color="#8c7862"></a-box>
+
+    <!-- ========================================== -->
+    <!-- MOBILIARIO SALÓN (DERECHA)                 -->
+    <!-- ========================================== -->
+    <!-- Mueble bajo TV pegado a la pared de la habitación (X = 0.07) -->
+    <a-box position="0.28 0.25 -1.1" width="0.42" height="0.50" depth="1.80" color="#6e4f3a"></a-box>
+    <!-- Televisor colgado en la pared de la habitación -->
+    <a-box position="0.11 1.15 -1.1" width="0.05" height="0.80" depth="1.40" color="#1a1a1a"></a-box>
+    <!-- Pantalla interior TV -->
+    <a-box position="0.138 1.15 -1.1" width="0.005" height="0.72" depth="1.32" color="#2c3e50"></a-box>
+
+    <!-- Alfombra del salón -->
+    <a-box position="2.0 0.01 -1.1" width="2.4" height="0.015" depth="2.8" color="#c7bdb0"></a-box>
+
+    <!-- Mesa de centro -->
+    <a-box position="1.85 0.22 -1.1" width="0.65" height="0.04" depth="1.20" color="#8c664c"></a-box>
+    <a-box position="1.58 0.11 -1.62" width="0.05" height="0.22" depth="0.05" color="#333333"></a-box>
+    <a-box position="2.12 0.11 -1.62" width="0.05" height="0.22" depth="0.05" color="#333333"></a-box>
+    <a-box position="1.58 0.11 -0.58" width="0.05" height="0.22" depth="0.05" color="#333333"></a-box>
+    <a-box position="2.12 0.11 -0.58" width="0.05" height="0.22" depth="0.05" color="#333333"></a-box>
+
+    <!-- Sofá enfrente de la tele (mirando hacia -X) -->
+    <!-- Base y asiento -->
+    <a-box position="3.15 0.22 -1.1" width="0.85" height="0.44" depth="2.20" color="#4a5568"></a-box>
+    <!-- Respaldo (en el lado +X, detrás del asiento) -->
+    <a-box position="3.48 0.58 -1.1" width="0.20" height="0.55" depth="2.20" color="#3b4454"></a-box>
+    <!-- Reposabrazos izquierdo y derecho -->
+    <a-box position="3.15 0.42 -2.12" width="0.85" height="0.32" depth="0.18" color="#3b4454"></a-box>
+    <a-box position="3.15 0.42 -0.08" width="0.85" height="0.32" depth="0.18" color="#3b4454"></a-box>
+    <!-- Cojines decorativos -->
+    <a-box position="3.30 0.52 -1.75" rotation="0 15 -15" width="0.14" height="0.34" depth="0.34" color="#d99b66"></a-box>
+
+    <!-- ========================================== -->
+    <!-- FACHADA HACIA LA TERRAZA SUPERIOR          -->
+    <!-- ========================================== -->
+    <a-box position="-3.6 1.3 -3.6" width="1.3" height="2.6" depth="0.16" color="#f2efe9"></a-box>
+    <a-box position="-0.7 1.3 -3.6" width="1.4" height="2.6" depth="0.16" color="#f2efe9"></a-box>
+    <a-box position="-2.175 1.3 -3.6" width="1.55" height="2.1" depth="0.05" color="#a3d5ff" opacity="0.4"></a-box>
+
+    <a-box position="0.7 1.3 -3.6" width="1.4" height="2.6" depth="0.16" color="#f2efe9"></a-box>
+    <a-box position="3.6 1.3 -3.6" width="1.3" height="2.6" depth="0.16" color="#f2efe9"></a-box>
+    <a-box position="2.175 1.3 -3.6" width="1.55" height="2.1" depth="0.05" color="#a3d5ff" opacity="0.4"></a-box>
+  </a-scene>
+
+    </a-scene>
+</body>
+</html>
